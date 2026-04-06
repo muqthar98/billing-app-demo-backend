@@ -118,5 +118,20 @@
     "stockQuantity": 200,
     "reorderLevel": 30,
     "unitConversions": [{ "fromUnit": "PCS", "toUnit": "DOZ", "factor": 0.0833 }]
+  },
+  {
+    "id": "prod-9",
+    "name": "Bricks 50KG Bag",
+    "sku": "BRI-50",
+    "description": "Ordinary Portland Brick, 50KG bag",
+    "category": "Building Materials",
+    "baseUnit": "BAG",
+    "basePrice": 14.0,
+    "sellingPrice": 19.5,
+    "foreignerPrice": 22.0,
+    "vatRate": 5,
+    "stockQuantity": 600,
+    "reorderLevel": 150,
+    "unitConversions": [{ "fromUnit": "BAG", "toUnit": "KG", "factor": 50 }]
   }
 ]
