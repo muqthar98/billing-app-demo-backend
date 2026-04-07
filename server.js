@@ -2,7 +2,7 @@ const express = require("express");
 const cors = require("cors")
 const app = express();
 
-app.use(cors({origin:"https://stupendous-lolly-095e51.netlify.app/"}))
+app.use(cors("*"))
 app.use(express.json());
 
 const collectionRoutes = require("./routes/collectionRoutes");
